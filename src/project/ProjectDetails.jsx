@@ -28,14 +28,14 @@ export default function ProjectDetails() {
 
       <h1 className="text-3xl font-bold border-l-3 border-accent pl-2">{project.title}</h1>
 
-      <p className="mt-4 text-subtext">
+      <p className="mt-4 text-subtext text-justify leading-relaxed">
         {project.fullDesc}
       </p>
 
       {project.responsibilities && (
         <div className="mt-6">
           <h3 className="font-semibold mb-2 text-xl">Key Responsibilities</h3>
-          <ul className="list-disc list-inside space-y-2 text-subtext">
+          <ul className="list-disc list-inside space-y-2 text-subtext text-justify leading-relaxed">
             {project.responsibilities.map((item, index) => (
               <li key={index}>{item}</li>
             ))}
